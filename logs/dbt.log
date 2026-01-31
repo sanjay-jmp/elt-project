@@ -1,0 +1,104 @@
+[0m21:57:25.197076 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002709C3E7E00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002709A268550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002709D63FC50>]}
+
+
+============================== 21:57:25.200234 | 3076b4b8-d0d6-480b-881a-a13544c5899c ==============================
+[0m21:57:25.200234 [info ] [MainThread]: Running with dbt=1.11.2
+[0m21:57:25.200971 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'no_print': 'None', 'write_json': 'True', 'use_colors': 'True', 'log_format': 'default', 'warn_error': 'None', 'log_path': 'logs', 'fail_fast': 'False', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'use_experimental_parser': 'False', 'version_check': 'True', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\HP\\.dbt', 'invocation_command': 'dbt init', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m21:57:32.523719 [debug] [MainThread]: Starter project path: C:\Users\HP\AppData\Roaming\Python\Python313\site-packages\dbt\include\starter_project
+[0m21:57:32.535653 [info ] [MainThread]: 
+Your new dbt project "custom_postgres" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m21:57:32.536271 [info ] [MainThread]: Setting up your profile.
+[0m22:00:51.809822 [info ] [MainThread]: Profile custom_postgres written to C:\Users\HP\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m22:00:51.811297 [debug] [MainThread]: Command `dbt init` succeeded at 22:00:51.811168 after 206.75 seconds
+[0m22:00:51.811628 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002709E6AB360>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002709E6CA0F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002709D5A9590>]}
+[0m22:00:51.811964 [debug] [MainThread]: Flushing usage events
+[0m22:00:53.324653 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:01:15.994573 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000250260D7E00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025023F58550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002502733FC50>]}
+
+
+============================== 22:01:15.997752 | 1e815e61-9fe5-41fc-9246-56ab8ba450cc ==============================
+[0m22:01:15.997752 [info ] [MainThread]: Running with dbt=1.11.2
+[0m22:01:15.998318 [debug] [MainThread]: running dbt with arguments {'write_json': 'True', 'no_print': 'None', 'invocation_command': 'dbt debug', 'profiles_dir': 'C:\\Users\\HP\\.dbt', 'printer_width': '80', 'warn_error': 'None', 'static_parser': 'True', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': 'logs', 'use_experimental_parser': 'False', 'version_check': 'True', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'log_format': 'default', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m22:01:16.018175 [info ] [MainThread]: dbt version: 1.11.2
+[0m22:01:16.018857 [info ] [MainThread]: python version: 3.13.3
+[0m22:01:16.019304 [info ] [MainThread]: python path: C:\Program Files\Python313\python.exe
+[0m22:01:16.019875 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m22:01:16.066242 [info ] [MainThread]: Using profiles dir at C:\Users\HP\.dbt
+[0m22:01:16.066831 [info ] [MainThread]: Using profiles.yml file at C:\Users\HP\.dbt\profiles.yml
+[0m22:01:16.067588 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\HP\Desktop\University\Projects\data-engineering-project\dbt_project.yml
+[0m22:01:16.068692 [info ] [MainThread]: adapter type: postgres
+[0m22:01:16.069280 [info ] [MainThread]: adapter version: 1.10.0
+[0m22:01:16.070142 [info ] [MainThread]: Configuration:
+[0m22:01:16.070553 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m22:01:16.071055 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m22:01:16.071679 [info ] [MainThread]: Required dependencies:
+[0m22:01:16.072199 [debug] [MainThread]: Executing "git --help"
+[0m22:01:16.121462 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m22:01:16.121936 [debug] [MainThread]: STDERR: "b''"
+[0m22:01:16.122262 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m22:01:16.123073 [info ] [MainThread]: Connection:
+[0m22:01:16.123733 [info ] [MainThread]:   host: destination_postgres
+[0m22:01:16.124313 [info ] [MainThread]:   port: 5432
+[0m22:01:16.124640 [info ] [MainThread]:   user: postgres
+[0m22:01:16.125091 [info ] [MainThread]:   database: destination_db
+[0m22:01:16.125563 [info ] [MainThread]:   schema: public
+[0m22:01:16.126009 [info ] [MainThread]:   connect_timeout: 10
+[0m22:01:16.126484 [info ] [MainThread]:   role: None
+[0m22:01:16.126838 [info ] [MainThread]:   search_path: None
+[0m22:01:16.127441 [info ] [MainThread]:   keepalives_idle: 0
+[0m22:01:16.128010 [info ] [MainThread]:   sslmode: None
+[0m22:01:16.128432 [info ] [MainThread]:   sslcert: None
+[0m22:01:16.128834 [info ] [MainThread]:   sslkey: None
+[0m22:01:16.129267 [info ] [MainThread]:   sslrootcert: None
+[0m22:01:16.129699 [info ] [MainThread]:   application_name: dbt
+[0m22:01:16.130134 [info ] [MainThread]:   retries: 1
+[0m22:01:16.130755 [info ] [MainThread]: Registered adapter: postgres=1.10.0
+[0m22:01:16.298189 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m22:01:16.477325 [debug] [MainThread]: Using postgres connection "debug"
+[0m22:01:16.477647 [debug] [MainThread]: On debug: select 1 as id
+[0m22:01:16.478056 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m22:01:18.804800 [debug] [MainThread]: Postgres adapter: Got a retryable error when attempting to open a postgres connection.
+1 attempts remaining. Retrying in 0 seconds.
+Error:
+could not translate host name "destination_postgres" to address: Name or service not known
+
+[0m22:01:19.648297 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m22:01:19.648704 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m22:01:19.649293 [debug] [MainThread]: On debug: No close available on handle
+[0m22:01:19.649494 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m22:01:19.650202 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m22:01:19.650860 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\HP\Desktop\University\Projects\data-engineering-project\dbt_project.yml> not found
+
+[0m22:01:19.651244 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  could not translate host name "destination_postgres" to address: Name or service not known
+  
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m22:01:19.652203 [debug] [MainThread]: Command `dbt debug` failed at 22:01:19.652108 after 3.81 seconds
+[0m22:01:19.652561 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m22:01:19.652898 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000250288015B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000250286244D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002502850C270>]}
+[0m22:01:19.653236 [debug] [MainThread]: Flushing usage events
+[0m22:01:20.900661 [debug] [MainThread]: An error was encountered while trying to flush usage events
